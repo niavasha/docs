@@ -17,12 +17,12 @@
   },
   "homepage": "https://github.com/sismics/docs#readme",
   "dependencies": {
-    "inquirer": "^5.1.0",
-    "minimist": "^1.2.0",
+    "inquirer": "^16.0.1",
+    "minimist": "^1.2.8",
     "ora": "^2.0.0",
     "preferences": "^1.0.2",
-    "recursive-readdir": "^2.2.2",
-    "request": "^2.83.0",
-    "underscore": "^1.8.3"
+    "recursive-readdir": "^2.2.3",
+    "request": "^2.88.2",
+    "underscore": "^1.13.8"
   }
 }
